@@ -2,23 +2,43 @@ import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import bcrypt from "bcryptjs";
 import { z } from "zod";
+import { sendWelcomeEmail } from "@/lib/email";
 
 export const dynamic = "force-dynamic";
 
+// Zod validation rules: name required, valid email, password at least 8 characters
 const signupSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters"),
-  email: z.string().email("Invalid email address"),
-  password: z.string().min(6, "Password must be at least 6 characters"),
+  name: z.string().trim().min(1, "Name is required"),
+  email: z.string().trim().email("Please enter a valid email address"),
+  password: z.string().min(8, "Password must be at least 8 characters long"),
 });
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json();
+    let body: any;
+    try {
+      body = await req.json();
+    } catch (parseError) {
+      console.error("SIGNUP_ERROR", parseError);
+      return NextResponse.json(
+        { error: "Invalid JSON request body" },
+        { status: 400 }
+      );
+    }
+
     const result = signupSchema.safeParse(body);
 
     if (!result.success) {
+      const fieldErrors: Record<string, string> = {};
+      result.error.issues.forEach((issue) => {
+        const fieldName = issue.path[0];
+        if (fieldName && typeof fieldName === "string" && !fieldErrors[fieldName]) {
+          fieldErrors[fieldName] = issue.message;
+        }
+      });
+      const firstMessage = result.error.issues?.[0]?.message || "Invalid input";
       return NextResponse.json(
-        { error: result.error.issues?.[0]?.message || "Invalid input" },
+        { error: firstMessage, fieldErrors },
         { status: 400 }
       );
     }
@@ -32,7 +52,10 @@ export async function POST(req: NextRequest) {
 
     if (existingUser) {
       return NextResponse.json(
-        { error: "An account with this email already exists" },
+        { 
+          error: "An account with this email already exists",
+          fieldErrors: { email: "An account with this email already exists" }
+        },
         { status: 400 }
       );
     }
@@ -55,13 +78,26 @@ export async function POST(req: NextRequest) {
       },
     });
 
+    // Make welcome email non-blocking in its own try/catch
+    try {
+      sendWelcomeEmail({ name: user.name, email: user.email }).catch((err) => {
+        console.warn("Background welcome email error:", err);
+      });
+    } catch (emailError) {
+      console.warn("Non-blocking welcome email catch:", emailError);
+    }
+
     return NextResponse.json({
       success: true,
       message: "Account created successfully",
       user,
     });
-  } catch (error) {
-    console.error("POST /api/auth/signup error:", error);
-    return NextResponse.json({ error: "Failed to create account" }, { status: 500 });
+  } catch (error: any) {
+    console.error("SIGNUP_ERROR", error);
+    const specificMessage = error?.message || (typeof error === "string" ? error : "Failed to create account");
+    return NextResponse.json(
+      { error: specificMessage },
+      { status: 500 }
+    );
   }
 }

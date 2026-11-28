@@ -10,6 +10,36 @@ const transporter = nodemailer.createTransport({
   },
 });
 
+export async function sendWelcomeEmail(user: { name?: string | null; email: string }) {
+  try {
+    if (!user.email) return;
+
+    const html = `
+      <div style="font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px; border: 1px solid #f0ebe3; border-radius: 12px; background: #faf7f2;">
+        <h2 style="color: #2d2d2d; font-family: serif;">Welcome to Artisana Home</h2>
+        <p>Namaste ${user.name || "Patron"},</p>
+        <p>Thank you for creating an account with Artisana Home. We are delighted to share our heritage handcrafted collections with you.</p>
+        <p>You can now save your favourite pieces to your wishlist, track orders, and request bespoke custom creations directly from your account.</p>
+        <div style="margin: 25px 0;">
+          <a href="${process.env.NEXTAUTH_URL || 'https://my-decor-website.vercel.app'}/account" style="background: #c67b5c; color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 24px; font-weight: 500; font-size: 14px;">
+            Visit Your Account
+          </a>
+        </div>
+        <p style="font-size: 12px; color: #999; margin-top: 30px;">Artisana Home — Jaipur, India</p>
+      </div>
+    `;
+
+    await transporter.sendMail({
+      from: process.env.SMTP_FROM || "Artisana Home <orders@artisanahome.com>",
+      to: user.email,
+      subject: "Welcome to Artisana Home",
+      html,
+    });
+  } catch (err) {
+    console.warn("Failed to send welcome email (non-fatal):", err);
+  }
+}
+
 export async function sendOrderConfirmationEmail(order: any) {
   try {
     const toEmail = order.guestEmail || order.user?.email;
