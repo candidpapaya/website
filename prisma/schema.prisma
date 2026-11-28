@@ -1,0 +1,230 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+enum OrderStatus {
+  PENDING
+  PAID
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentMethod {
+  COD
+  RAZORPAY
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+}
+
+enum DiscountType {
+  PERCENT
+  FLAT
+}
+
+enum CustomRequestStatus {
+  PENDING
+  CONTACTED
+  CLOSED
+}
+
+model User {
+  id           String         @id @default(uuid())
+  name         String?
+  email        String         @unique
+  passwordHash String
+  role         String         @default("CUSTOMER") // "CUSTOMER" or "ADMIN"
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  addresses    Address[]
+  orders       Order[]
+  wishlist     WishlistItem[]
+}
+
+model Address {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  firstName String
+  lastName  String
+  email     String
+  phone     String
+  street    String
+  city      String
+  state     String
+  pincode   String
+  isDefault Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Category {
+  id          String    @id @default(uuid())
+  name        String
+  slug        String    @unique
+  image       String
+  description String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+}
+
+model Collection {
+  id          String    @id @default(uuid())
+  name        String
+  slug        String    @unique
+  image       String
+  description String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+}
+
+model Product {
+  id           Int            @id @default(autoincrement())
+  name         String
+  slug         String         @unique
+  description  String
+  price        Float
+  salePrice    Float?
+  stock        Int            @default(50)
+  isNew        Boolean        @default(false)
+  isBestseller Boolean        @default(false)
+  sizes        String         @default("[\"Standard\"]") // JSON array string
+  colors       String         @default("[\"Natural\"]") // JSON array string
+  categoryId   String
+  category     Category       @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  collectionId String
+  collection   Collection     @relation(fields: [collectionId], references: [id], onDelete: Restrict)
+  images       ProductImage[]
+  reviews      Review[]
+  orderItems   OrderItem[]
+  wishlist     WishlistItem[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+}
+
+model ProductImage {
+  id        String   @id @default(uuid())
+  productId Int
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  url       String
+  isPrimary Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model WishlistItem {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId Int
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, productId])
+}
+
+model Review {
+  id        String   @id @default(uuid())
+  productId Int?
+  product   Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  name      String
+  rating    Int      @default(5)
+  text      String
+  verified  Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Coupon {
+  id             String       @id @default(uuid())
+  code           String       @unique
+  discountType   String       @default("PERCENT") // "PERCENT" or "FLAT"
+  value          Float
+  minOrderAmount Float        @default(0)
+  maxDiscount    Float?
+  isActive       Boolean      @default(true)
+  expiresAt      DateTime?
+  createdAt      DateTime     @default(now())
+}
+
+model Order {
+  id                String      @id @default(uuid())
+  orderNumber       String      @unique
+  userId            String?
+  user              User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  guestEmail        String?
+  customerName      String
+  customerPhone     String
+  shippingAddress   String      // JSON string of full address
+  status            String      @default("PENDING") // PENDING, PAID, SHIPPED, DELIVERED, CANCELLED
+  paymentMethod     String      @default("COD") // COD, RAZORPAY
+  paymentStatus     String      @default("PENDING") // PENDING, PAID, FAILED
+  razorpayOrderId   String?
+  razorpayPaymentId String?
+  trackingNumber    String?
+  subtotal          Float
+  discount          Float       @default(0)
+  couponCode        String?
+  shippingFee       Float       @default(0)
+  total             Float
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+  items             OrderItem[]
+}
+
+model OrderItem {
+  id            String  @id @default(uuid())
+  orderId       String
+  order         Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId     Int?
+  product       Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  name          String
+  price         Float
+  quantity      Int     @default(1)
+  selectedSize  String
+  selectedColor String
+  image         String
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model ContactMessage {
+  id        String   @id @default(uuid())
+  name      String
+  email     String
+  subject   String
+  message   String
+  status    String   @default("UNREAD") // UNREAD, READ, REPLIED
+  createdAt DateTime @default(now())
+}
+
+model CustomOrderRequest {
+  id                  String   @id @default(uuid())
+  name                String
+  phone               String
+  email               String
+  productType         String
+  preferredCollection String
+  size                String?
+  colorPreference     String?
+  message             String?
+  imageUrl            String?
+  status              String   @default("PENDING") // PENDING, CONTACTED, CLOSED
+  createdAt           DateTime @default(now())
+}

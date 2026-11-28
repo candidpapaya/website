@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "name": "Terracotta Geometric Wall Plate",
+    "slug": "terracotta-geometric-wall-plate",
+    "category": "wall-art-work",
+    "collection": "geometry",
+    "price": 2499,
+    "salePrice": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&q=80",
+      "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=800&q=80"
+    ],
+    "description": "Hand-painted terracotta wall plate featuring intricate geometric patterns inspired by traditional Indian art. Each piece is individually crafted by our artisans, making every plate unique. Perfect for adding a warm, earthy accent to any wall.",
+    "isNew": true,
+    "isBestseller": true,
+    "sizes": ["Small (8\")", "Medium (12\")", "Large (16\")"],
+    "colors": ["Terracotta", "Cream", "Olive"]
+  },
+  {
+    "id": 2,
+    "name": "Hexagonal Brass Wall Art Set",
+    "slug": "hexagonal-brass-wall-art-set",
+    "category": "wall-art-work",
+    "collection": "geometry",
+    "price": 4500,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1582582621959-48d27397dc69?w=800&q=80",
+      "https://images.unsplash.com/photo-1594040226829-7f251ab46d80?w=800&q=80"
+    ],
+    "description": "A set of three hexagonal brass wall accents with hammered texture. These geometric pieces bring a modern yet artisanal feel to your living space. Can be arranged in multiple configurations.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Set of 3", "Set of 5"],
+    "colors": ["Antique Brass", "Gold"]
+  },
+  {
+    "id": 3,
+    "name": "Paper Mache Floral Vase",
+    "slug": "paper-mache-floral-vase",
+    "category": "shelves-decor",
+    "collection": "paper-mache",
+    "price": 1800,
+    "salePrice": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&q=80",
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80"
+    ],
+    "description": "Delicate paper mache vase adorned with hand-painted floral motifs. This lightweight yet sturdy piece is crafted from recycled paper, making it an eco-friendly decor choice. Ideal for dried flowers and decorative branches.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Small (6\")", "Medium (10\")"],
+    "colors": ["Ivory", "Sage Green", "Dusty Rose"]
+  },
+  {
+    "id": 4,
+    "name": "Layered Ceramic Table Runner",
+    "slug": "layered-ceramic-table-runner",
+    "category": "dining-table-decor",
+    "collection": "textured-layers",
+    "price": 3200,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80",
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&q=80"
+    ],
+    "description": "A stunning textured ceramic table centerpiece with layered glaze finish. The organic waves and ridges are formed by hand, giving each piece its own character. Serves as a beautiful conversation starter at dinner gatherings.",
+    "isNew": true,
+    "isBestseller": true,
+    "sizes": ["12\" x 4\"", "18\" x 6\""],
+    "colors": ["Earth Brown", "Ocean Blue"]
+  },
+  {
+    "id": 5,
+    "name": "Geometric Candle Holder Trio",
+    "slug": "geometric-candle-holder-trio",
+    "category": "candle-holders",
+    "collection": "geometry",
+    "price": 2200,
+    "salePrice": 1799,
+    "images": [
+      "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=800&q=80",
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&q=80"
+    ],
+    "description": "Set of three geometric candle holders in ascending heights. Cast in concrete with clean angular lines, these holders add a modern minimalist touch. Compatible with standard taper and pillar candles.",
+    "isNew": false,
+    "isBestseller": true,
+    "sizes": ["Set of 3"],
+    "colors": ["Concrete Grey", "Blush Pink", "Charcoal"]
+  },
+  {
+    "id": 6,
+    "name": "Paper Mache Elephant Figurine",
+    "slug": "paper-mache-elephant-figurine",
+    "category": "shelves-decor",
+    "collection": "paper-mache",
+    "price": 1200,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80",
+      "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=800&q=80"
+    ],
+    "description": "Charming hand-crafted paper mache elephant figurine with detailed hand-painted patterns. A symbol of good fortune and wisdom, this piece adds whimsy and cultural richness to shelves and mantels.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Small (4\")", "Large (8\")"],
+    "colors": ["Natural", "Turquoise", "Maroon"]
+  },
+  {
+    "id": 7,
+    "name": "Textured Clay Desk Organizer",
+    "slug": "textured-clay-desk-organizer",
+    "category": "desk-accessories",
+    "collection": "textured-layers",
+    "price": 1500,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80"
+    ],
+    "description": "Multi-compartment desk organizer made from textured clay with a layered finish. Features slots for pens, a tray for stationery, and a small planter section. Functional art for the modern workspace.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Standard"],
+    "colors": ["Sand", "Forest Green"]
+  },
+  {
+    "id": 8,
+    "name": "Macrame Plant Hanger",
+    "slug": "macrame-plant-hanger",
+    "category": "plant-holders",
+    "collection": "textured-layers",
+    "price": 899,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?w=800&q=80",
+      "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=800&q=80"
+    ],
+    "description": "Hand-knotted macrame plant hanger made from 100% natural cotton cord. The layered knot pattern creates a beautiful textured look. Suitable for pots up to 6 inches in diameter.",
+    "isNew": false,
+    "isBestseller": true,
+    "sizes": ["Small (24\")", "Large (36\")"],
+    "colors": ["Natural White", "Sage"]
+  },
+  {
+    "id": 9,
+    "name": "Diamond Pattern Wall Hanging",
+    "slug": "diamond-pattern-wall-hanging",
+    "category": "wall-art-work",
+    "collection": "geometry",
+    "price": 3800,
+    "salePrice": 2999,
+    "images": [
+      "https://images.unsplash.com/photo-1582582621959-48d27397dc69?w=800&q=80",
+      "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&q=80"
+    ],
+    "description": "Large woven wall hanging featuring bold diamond geometric patterns. Crafted from hand-dyed cotton and jute fibers on a wooden dowel. Makes a striking focal point in bedrooms and living rooms.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Medium (18\"x24\")", "Large (24\"x36\")"],
+    "colors": ["Mustard & Cream", "Rust & Natural"]
+  },
+  {
+    "id": 10,
+    "name": "Paper Mache Fruit Bowl",
+    "slug": "paper-mache-fruit-bowl",
+    "category": "dining-table-decor",
+    "collection": "paper-mache",
+    "price": 1600,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80",
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&q=80"
+    ],
+    "description": "Elegant paper mache fruit bowl with a hand-lacquered finish. Lightweight yet durable, with beautiful Kashmiri-inspired floral patterns. Perfect as a dining table centerpiece or for holding potpourri.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Standard (10\")"],
+    "colors": ["Blue Floral", "Red Floral", "Green Floral"]
+  },
+  {
+    "id": 11,
+    "name": "Textured Wave Candle Set",
+    "slug": "textured-wave-candle-set",
+    "category": "candle-holders",
+    "collection": "textured-layers",
+    "price": 1800,
+    "salePrice": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&q=80",
+      "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=800&q=80"
+    ],
+    "description": "Set of layered ceramic candle holders with an organic wave texture. The matte glaze catches light beautifully, creating warm shadows. Includes soy wax candles in vanilla and sandalwood scents.",
+    "isNew": false,
+    "isBestseller": true,
+    "sizes": ["Set of 2", "Set of 4"],
+    "colors": ["Cream", "Terracotta"]
+  },
+  {
+    "id": 12,
+    "name": "Geometric Terrazzo Planter",
+    "slug": "geometric-terrazzo-planter",
+    "category": "plant-holders",
+    "collection": "geometry",
+    "price": 2800,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80",
+      "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=800&q=80"
+    ],
+    "description": "Angular geometric planter made from hand-poured terrazzo. Features a drainage hole and matching saucer. The clean lines and speckled texture bring an architectural quality to your plant display.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Small (4\")", "Medium (6\")", "Large (8\")"],
+    "colors": ["White Terrazzo", "Pink Terrazzo"]
+  },
+  {
+    "id": 13,
+    "name": "Artisan Napkin Ring Set",
+    "slug": "artisan-napkin-ring-set",
+    "category": "dining-table-decor",
+    "collection": "geometry",
+    "price": 950,
+    "salePrice": 799,
+    "images": [
+      "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80",
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&q=80"
+    ],
+    "description": "Set of six handcrafted brass napkin rings with geometric cutout patterns. Each ring is hand-finished for a slight antique look. Elevate your table setting with these elegant yet simple accessories.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Set of 6"],
+    "colors": ["Antique Brass", "Rose Gold"]
+  },
+  {
+    "id": 14,
+    "name": "Paper Mache Wall Mask",
+    "slug": "paper-mache-wall-mask",
+    "category": "wall-art-work",
+    "collection": "paper-mache",
+    "price": 3500,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80",
+      "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=800&q=80"
+    ],
+    "description": "Dramatic paper mache decorative wall mask with hand-painted details. Inspired by tribal art forms, this piece adds cultural depth and artistic flair. Lightweight for easy wall mounting.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Standard (14\")"],
+    "colors": ["Multicolor", "Monochrome"]
+  },
+  {
+    "id": 15,
+    "name": "Layered Ceramic Bookends",
+    "slug": "layered-ceramic-bookends",
+    "category": "desk-accessories",
+    "collection": "textured-layers",
+    "price": 2400,
+    "salePrice": 1999,
+    "images": [
+      "https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80"
+    ],
+    "description": "Pair of sculptural bookends with layered ceramic slabs in graduating tones. Heavy enough to hold books securely while serving as a standalone art piece. Each pair is hand-assembled.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Pair"],
+    "colors": ["Earth Tones", "Ocean Gradient"]
+  },
+  {
+    "id": 16,
+    "name": "Terracotta Hanging Planter",
+    "slug": "terracotta-hanging-planter",
+    "category": "plant-holders",
+    "collection": "textured-layers",
+    "price": 1200,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=800&q=80",
+      "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?w=800&q=80"
+    ],
+    "description": "Handmade terracotta hanging planter with textured band details and cotton rope hanger. The natural clay finish breathes well for plant health. Includes a matching drip tray.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Small (5\")", "Medium (7\")"],
+    "colors": ["Natural Terracotta", "Whitewashed"]
+  },
+  {
+    "id": 17,
+    "name": "Geometric Mirror Frame",
+    "slug": "geometric-mirror-frame",
+    "category": "wall-art-work",
+    "collection": "geometry",
+    "price": 5500,
+    "salePrice": 4499,
+    "images": [
+      "https://images.unsplash.com/photo-1594040226829-7f251ab46d80?w=800&q=80",
+      "https://images.unsplash.com/photo-1582582621959-48d27397dc69?w=800&q=80"
+    ],
+    "description": "Statement mirror with a hand-welded geometric metal frame in an art deco inspired pattern. The golden finish adds warmth to entryways and living rooms. Mirror glass is included and pre-mounted.",
+    "isNew": true,
+    "isBestseller": true,
+    "sizes": ["18\" diameter", "24\" diameter"],
+    "colors": ["Gold", "Matte Black"]
+  },
+  {
+    "id": 18,
+    "name": "Paper Mache Coaster Set",
+    "slug": "paper-mache-coaster-set",
+    "category": "dining-table-decor",
+    "collection": "paper-mache",
+    "price": 800,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&q=80",
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80"
+    ],
+    "description": "Set of six hand-painted paper mache coasters in a matching holder. Featuring traditional Kashmiri chinar leaf patterns with a protective lacquer coating. Heat-resistant and wipeable.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Set of 6"],
+    "colors": ["Blue", "Green", "Red"]
+  },
+  {
+    "id": 19,
+    "name": "Sculptural Shelf Accent",
+    "slug": "sculptural-shelf-accent",
+    "category": "shelves-decor",
+    "collection": "textured-layers",
+    "price": 2100,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80",
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&q=80"
+    ],
+    "description": "Abstract sculptural shelf accent made from layered and folded clay. The organic form resembles flowing fabric frozen in time. Each piece is unique in its exact shape and texture variations.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Small (5\")", "Large (9\")"],
+    "colors": ["Stone White", "Warm Grey"]
+  },
+  {
+    "id": 20,
+    "name": "Brass Geometric Pen Stand",
+    "slug": "brass-geometric-pen-stand",
+    "category": "desk-accessories",
+    "collection": "geometry",
+    "price": 1350,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80",
+      "https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=800&q=80"
+    ],
+    "description": "Sleek brass pen stand with a faceted geometric design. The weighted base ensures stability while the angular compartments hold pens, pencils, and small accessories. Develops a beautiful patina over time.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Standard"],
+    "colors": ["Polished Brass", "Antique Brass"]
+  },
+  {
+    "id": 21,
+    "name": "Paper Mache Decorative Box",
+    "slug": "paper-mache-decorative-box",
+    "category": "shelves-decor",
+    "collection": "paper-mache",
+    "price": 1400,
+    "salePrice": 1099,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80",
+      "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=800&q=80"
+    ],
+    "description": "Ornate paper mache keepsake box with a fitted lid. The exterior is lavishly hand-painted with Persian-inspired floral patterns. Lined with soft velvet inside. Perfect for jewelry or treasured mementos.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Small (4\"x3\")", "Medium (6\"x4\")"],
+    "colors": ["Royal Blue", "Emerald", "Burgundy"]
+  },
+  {
+    "id": 22,
+    "name": "Textured Stoneware Candle Jar",
+    "slug": "textured-stoneware-candle-jar",
+    "category": "candle-holders",
+    "collection": "textured-layers",
+    "price": 1100,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=800&q=80",
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&q=80"
+    ],
+    "description": "Handthrown stoneware candle jar with a textured dimpled surface. Comes filled with hand-poured soy wax in calming lavender scent. After the candle burns, reuse the jar as a beautiful planter or container.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Standard (3.5\"x4\")"],
+    "colors": ["Speckled White", "Olive"]
+  },
+  {
+    "id": 23,
+    "name": "Woven Desk Mat",
+    "slug": "woven-desk-mat",
+    "category": "desk-accessories",
+    "collection": "textured-layers",
+    "price": 1800,
+    "salePrice": 1499,
+    "images": [
+      "https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=800&q=80",
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80"
+    ],
+    "description": "Hand-woven desk mat made from natural jute and cotton blend. The layered weave pattern provides cushion for your keyboard and mouse while protecting your desk. Naturally anti-static and durable.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Small (12\"x18\")", "Large (16\"x24\")"],
+    "colors": ["Natural", "Charcoal"]
+  },
+  {
+    "id": 24,
+    "name": "Ceramic Cone Plant Holder",
+    "slug": "ceramic-cone-plant-holder",
+    "category": "plant-holders",
+    "collection": "geometry",
+    "price": 1650,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80",
+      "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?w=800&q=80"
+    ],
+    "description": "Conical ceramic wall planter with geometric line engravings. Mounts flush to the wall with included hardware. Drainage hole prevents overwatering. A stunning way to display trailing plants or succulents.",
+    "isNew": false,
+    "isBestseller": true,
+    "sizes": ["Small (4\")", "Large (6\")"],
+    "colors": ["White", "Terracotta", "Black"]
+  },
+  {
+    "id": 25,
+    "name": "Layered Glass Tealight Holder",
+    "slug": "layered-glass-tealight-holder",
+    "category": "candle-holders",
+    "collection": "textured-layers",
+    "price": 950,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800&q=80",
+      "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=800&q=80"
+    ],
+    "description": "Hand-blown glass tealight holder with layered color bands. When lit, the candle creates a mesmerizing glow through the translucent layers. Perfect for creating ambiance at dinner parties.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Single", "Set of 3"],
+    "colors": ["Amber", "Smoky Blue"]
+  },
+  {
+    "id": 26,
+    "name": "Paper Mache Pendant Light Shade",
+    "slug": "paper-mache-pendant-light-shade",
+    "category": "shelves-decor",
+    "collection": "paper-mache",
+    "price": 4200,
+    "salePrice": 3499,
+    "images": [
+      "https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=800&q=80",
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&q=80"
+    ],
+    "description": "Stunning paper mache pendant light shade with intricate cut-out patterns. When illuminated, it casts beautiful shadow patterns on walls and ceiling. Lightweight and easy to install with standard pendant hardware.",
+    "isNew": true,
+    "isBestseller": true,
+    "sizes": ["Small (10\")", "Large (16\")"],
+    "colors": ["Natural", "Gold Leaf"]
+  },
+  {
+    "id": 27,
+    "name": "Geometric Trivet Set",
+    "slug": "geometric-trivet-set",
+    "category": "dining-table-decor",
+    "collection": "geometry",
+    "price": 1250,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80",
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&q=80"
+    ],
+    "description": "Set of two interlocking geometric trivets made from reclaimed teak wood. The hexagonal pattern fits together or stands alone. Heat-resistant and food-safe with a natural oil finish.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Set of 2"],
+    "colors": ["Natural Teak", "Dark Walnut"]
+  },
+  {
+    "id": 28,
+    "name": "Abstract Clay Wall Sculpture",
+    "slug": "abstract-clay-wall-sculpture",
+    "category": "wall-art-work",
+    "collection": "textured-layers",
+    "price": 8500,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1582582621959-48d27397dc69?w=800&q=80",
+      "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&q=80"
+    ],
+    "description": "Large-scale abstract wall sculpture crafted from layered clay slabs. The organic, flowing forms create dramatic shadows that change throughout the day. A museum-quality statement piece for spacious rooms.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["24\" x 18\"", "36\" x 24\""],
+    "colors": ["Matte White", "Warm Sandstone"]
+  },
+  {
+    "id": 29,
+    "name": "Paper Mache Trinket Tray",
+    "slug": "paper-mache-trinket-tray",
+    "category": "desk-accessories",
+    "collection": "paper-mache",
+    "price": 850,
+    "salePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80",
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80"
+    ],
+    "description": "Small paper mache trinket tray with scalloped edges and hand-painted garden scenes. Lacquered for durability and easy cleaning. Keep rings, keys, and small accessories beautifully organized.",
+    "isNew": false,
+    "isBestseller": false,
+    "sizes": ["Standard (5\"x7\")"],
+    "colors": ["Floral Garden", "Chinar Leaf"]
+  },
+  {
+    "id": 30,
+    "name": "Textured Ceramic Planter Trio",
+    "slug": "textured-ceramic-planter-trio",
+    "category": "plant-holders",
+    "collection": "textured-layers",
+    "price": 3200,
+    "salePrice": 2699,
+    "images": [
+      "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?w=800&q=80",
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80"
+    ],
+    "description": "Trio of hand-turned ceramic planters with layered ridged texture. Available in complementary earthy tones that look beautiful grouped together. Each includes a drainage hole and bamboo saucer.",
+    "isNew": true,
+    "isBestseller": false,
+    "sizes": ["Set of 3 (4\", 5\", 6\")"],
+    "colors": ["Earth Trio", "Pastel Trio"]
+  }
+]

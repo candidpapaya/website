@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-cream: #FAF7F2;
+  --color-cream-dark: #F0EBE3;
+  --color-terracotta: #C67B5C;
+  --color-terracotta-dark: #A85E3F;
+  --color-warm-brown: #8B6F4E;
+  --color-charcoal: #2D2D2D;
+  --color-charcoal-light: #4A4A4A;
+  --color-sage: #587A50;
+  --color-gold: #D4AF37;
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+    background-color: #FAF7F2;
+    color: #2D2D2D;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading), Georgia, serif;
+    font-weight: 600;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Fallback color utilities */
+.bg-cream { background-color: #FAF7F2; }
+.bg-cream-dark { background-color: #F0EBE3; }
+.bg-terracotta { background-color: #C67B5C; }
+.bg-terracotta-dark { background-color: #A85E3F; }
+.bg-charcoal { background-color: #2D2D2D; }
+.bg-charcoal-light { background-color: #4A4A4A; }
+.text-cream { color: #FAF7F2; }
+.text-terracotta { color: #C67B5C; }
+.text-terracotta-dark { color: #A85E3F; }
+.text-warm-brown { color: #8B6F4E; }
+.text-charcoal { color: #2D2D2D; }
+.text-charcoal-light { color: #4A4A4A; }
+.text-sage { color: #587A50; }
+.text-gold { color: #D4AF37; }
+.border-cream-dark { border-color: #E6DFD5; }
+.border-terracotta { border-color: #C67B5C; }
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B6F4E;
+  border-radius: 3px;
+}
+
+/* Image zoom on hover */
+.product-image-hover {
+  transition: transform 0.5s ease;
+}
+
+.product-image-hover:hover {
+  transform: scale(1.05);
 }
