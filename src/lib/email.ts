@@ -1,14 +1,44 @@
 import nodemailer from "nodemailer";
 
-const transporter = nodemailer.createTransport({
-  host: process.env.SMTP_HOST || "smtp.ethereal.email",
-  port: Number(process.env.SMTP_PORT) || 587,
-  secure: Number(process.env.SMTP_PORT) === 465,
-  auth: {
-    user: process.env.SMTP_USER || "orders@artisanahome.com",
-    pass: process.env.SMTP_PASS || "secret",
-  },
-});
+export function getTransporter() {
+  return nodemailer.createTransport({
+    host: process.env.SMTP_HOST || "smtp.ethereal.email",
+    port: Number(process.env.SMTP_PORT) || 587,
+    secure: Number(process.env.SMTP_PORT) === 465,
+    auth: {
+      user: process.env.SMTP_USER || "orders@artisanahome.com",
+      pass: process.env.SMTP_PASS || "secret",
+    },
+  });
+}
+
+const transporter = getTransporter();
+
+export async function sendOtpEmail(email: string, name: string, otp: string) {
+  const html = `
+    <div style="font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px; border: 1px solid #f0ebe3; border-radius: 12px; background: #faf7f2;">
+      <h2 style="color: #2d2d2d; font-family: serif;">Verify Your Email — Artisana Home</h2>
+      <p>Namaste ${name || "Patron"},</p>
+      <p>Use the following One-Time Password (OTP) to complete your account registration:</p>
+      <div style="margin: 24px 0; text-align: center;">
+        <span style="display: inline-block; font-size: 28px; font-weight: bold; letter-spacing: 6px; padding: 14px 28px; background: #ffffff; border: 1px solid #e6dfd5; border-radius: 12px; color: #c67b5c;">
+          ${otp}
+        </span>
+      </div>
+      <p style="font-size: 13px; color: #666;">This OTP is valid for 10 minutes. If you did not request this, please ignore this email.</p>
+      <p style="font-size: 12px; color: #999; margin-top: 30px;">Artisana Home — Jaipur, India</p>
+    </div>
+  `;
+
+  const info = await transporter.sendMail({
+    from: process.env.SMTP_FROM || "Artisana Home <orders@artisanahome.com>",
+    to: email,
+    subject: "Your Artisana Home Verification OTP",
+    html,
+  });
+
+  return info;
+}
 
 export async function sendWelcomeEmail(user: { name?: string | null; email: string }) {
   try {

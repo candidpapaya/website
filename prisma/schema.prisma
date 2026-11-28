@@ -228,3 +228,13 @@ model CustomOrderRequest {
   status              String   @default("PENDING") // PENDING, CONTACTED, CLOSED
   createdAt           DateTime @default(now())
 }
+
+model OtpVerification {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  otp          String
+  expiresAt    DateTime
+  createdAt    DateTime @default(now())
+}
