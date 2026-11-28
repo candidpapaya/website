@@ -6,6 +6,8 @@ import { z } from "zod";
 import Razorpay from "razorpay";
 import { sendOrderConfirmationEmail } from "@/lib/email";
 
+export const dynamic = "force-dynamic";
+
 const orderItemSchema = z.object({
   productId: z.number(),
   quantity: z.number().min(1),

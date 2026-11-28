@@ -8,6 +8,8 @@ import { categories, collections, getNewArrivals } from "@/lib/utils";
 import prisma from "@/lib/prisma";
 import { formatDbProduct } from "@/lib/api-helpers";
 
+export const dynamic = "force-dynamic";
+
 const instagramImages = [
   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500&q=80",
   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=500&q=80",

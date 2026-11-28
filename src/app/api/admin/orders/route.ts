@@ -3,6 +3,8 @@ import prisma from "@/lib/prisma";
 import { requireAdmin, unauthorizedAdminResponse } from "@/lib/admin-auth";
 import { sendOrderStatusEmail } from "@/lib/email";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(req: NextRequest) {
   const admin = await requireAdmin();
   if (!admin) return unauthorizedAdminResponse();

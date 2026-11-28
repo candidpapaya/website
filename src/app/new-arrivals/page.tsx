@@ -3,6 +3,8 @@ import ProductCard from "@/components/ProductCard";
 import prisma from "@/lib/prisma";
 import { formatDbProduct } from "@/lib/api-helpers";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "New Arrivals — Artisana Home",
   description: "Discover the latest handcrafted home decor pieces from Artisana Home. Freshly crafted by our artisans.",

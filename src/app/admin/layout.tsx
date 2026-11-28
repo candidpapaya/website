@@ -4,6 +4,8 @@ import { authOptions } from "@/lib/auth";
 import Link from "next/link";
 import React from "react";
 
+export const dynamic = "force-dynamic";
+
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const session = await getServerSession(authOptions);
   const user = session?.user as any;
